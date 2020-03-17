@@ -2,5 +2,5 @@
 
 * **[Authoritative DNS Performance](https://github.com/sandeeprenjith/dnsblast/wiki/Authoritative-DNS-performance)**
 * **[Recursive DNS Performance](https://github.com/sandeeprenjith/dnsblast/wiki/Recursive-DNS-performance)**
-* **[DNS over TLS](https://github.com/sandeeprenjith/dnsblast/wiki/Authoritative-DNS-performance)**
-* **[IPv6](https://github.com/sandeeprenjith/dnsblast/wiki/Authoritative-DNS-performance)**
+* **[DNS over TLS](https://github.com/sandeeprenjith/dnsblast/wiki/DNS-over-TLS)**
+* **[IPv6](https://github.com/sandeeprenjith/dnsblast/wiki/IPv6)**
