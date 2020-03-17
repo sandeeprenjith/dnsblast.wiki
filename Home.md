@@ -96,4 +96,40 @@ EXECUTING TEST
 | Average Latency     | 26.675527ms            |
 +---------------------+------------------------+
 ```
-> Note: This is a tiny Ubuntu VM running on Virtualbox. In real scenarios, the concurrent queries (-q) and rate (-r) should be tweaked to reflect approximate server capability.
+> Note: This is a tiny Ubuntu VM running on Virtualbox. In real scenarios, the concurrent queries (-q) and rate (-r) should be tweaked to reflect approximate server capability
+
+## Recursive DNS performance 
+
+To test recursive DNS performance, three components are required. 
+
+* Client running DNSBlast
+* DNS server
+* Fake DNS responder
+
+Here are a couple of ideas for creating a fake DNS responder
+
+* [BIND](https://github.com/sandeeprenjith/dnsblast/tree/master/fake-responders/Bind)
+* [CoreDNS(DNS over TLS)](https://github.com/sandeeprenjith/dnsblast/tree/master/fake-responders/Coredns)
+
+The fake DNS responder should be added as a forwarder on the DNS server being tested with a "forward-only" configuration. 
+Below is a depiction of the setup. 
+
+```
+
+        +---------------+                           +---------------+
+        |               |                           |               |
+        |  Client       +-------------------------->+   Device      +
+        |  (DNSBlast)   +<--------------------------+    under Test |
+        |               |                           | (DNS Server)  |
+        +---------------+                           +-----+---+-----+
+                                                          |   ^
+                                                          |   |
+                                                          |   |
+                                                          v   |
+                                                    +-----+---+------+
+                                                    | Fake DNS       |
+                                                    |     Responder  |
+                                                    |                |
+                                                    +----------------+
+
+```
