@@ -185,7 +185,7 @@ EXECUTING TEST
 > Note: Using "-c 100" along with an input file is not properly implemented now. If using an input file, dont use the "-c" flag. Around 99% percent of the responses would be from cache in this case ( could vary depending on the input file size and test duration ). 
 
 
-### DNS over TLS
+## DNS over TLS
 
 To use DNS over TLS use the flag "-proto" with the value "tls".
 
