@@ -47,7 +47,7 @@ tester@ubu-18:~$ dig @192.168.130.9 yahoo.com.com +short
 172.21.21.21
 ```
 
-### CoreDNS
+## CoreDNS
 
 CoreDNS is a relatively new DNS server and is currently the default DNS server for Kubernetes. CoreDNS functionality is expanded using plugins, which makes it very versatile. In my experience, it does not seem to perform as well as BIND but the functionality is greater. CoreDNS can be configured as a fake DNS responder using a plugin named Erratic.
 
