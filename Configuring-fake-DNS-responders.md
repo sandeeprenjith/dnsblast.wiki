@@ -86,3 +86,9 @@ Below is the configuration file I use to configure CoreDNS as a fake DNS respond
 }
 
 ```
+
+### Using BIND and RPZ
+
+This is an article I found where RPZs are used by BIND to achieve a similar objective. 
+
+https://jpmens.net/2011/04/26/how-to-configure-your-bind-resolvers-to-lie-using-response-policy-zones-rpz/
